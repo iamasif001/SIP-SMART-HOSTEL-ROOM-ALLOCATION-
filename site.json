@@ -1,0 +1,10 @@
+{
+  "description": "Efficiently manage hostel operations with a comprehensive system for room allocation, student management, and payment tracking, tailored for administrators, wardens, and students.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
